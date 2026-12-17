@@ -1,7 +1,7 @@
 # Quellen: Statistik über Wertpapierinvestments
 
 Recherchestand **17.12.2026**. „Stand“ = Datum, das der Herausgeber auf der Download-Seite oder im Dokument angibt.
-Alle Dokumente gelten nach unserem Kenntnisstand aktuell. Ältere Fassungen, die ersetzt sind, stehen in Abschnitt F.
+Alle Dokumente gelten nach unserem Kenntnisstand aktuell. Ältere Fassungen, die ersetzt sind, stehen in Abschnitt G.
 
 Einstiegsseite der Bundesbank:
 [Statistik über Wertpapierinvestments (Meldewesen)](https://www.bundesbank.de/de/service/meldewesen/bankenstatistik/statistik-ueber-wertpapierinvestments-613164)

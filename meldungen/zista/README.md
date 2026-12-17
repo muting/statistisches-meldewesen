@@ -9,12 +9,12 @@ Gemini-Notebook-Kontext für die MFI-Zinsstatistik der Deutschen Bundesbank
 | --- | --- | --- |
 | [kontext.md](kontext.md) | Aufbereiteter Fachkontext: Steckbrief, Meldeschemata ZA/ZB, Definitionen, Zinsberechnung, Produkt-FAQ, Prüfregeln, NExt-Einreichung, Abgabetermine | als Quelle hochladen |
 | [quellen.md](quellen.md) | Liste aller aktuell gültigen offiziellen Dokumente mit Link, Stand und Herausgeber | als Quelle hochladen; die verlinkten PDFs zusätzlich als Quellen hinzufügen |
-| [gemini-anweisungen.md](gemini-anweisungen.md) | Rollen- und Arbeitsanweisung für das Notebook | als Notebook-Anweisung verwenden |
+| [notebook-anweisungen.md](notebook-anweisungen.md) | Rollen- und Arbeitsanweisung für das Notebook | als Notebook-Anweisung verwenden |
 
 ## Notebook einrichten
 
 1. Neues Gemini Notebook „ZISTA – MFI-Zinsstatistik“ anlegen.
-2. Den Text aus `gemini-anweisungen.md` (ab der Trennlinie) als Anweisung einfügen.
+2. Den Text aus `notebook-anweisungen.md` (ab der Trennlinie) als Anweisung einfügen.
 3. `kontext.md` und `quellen.md` als Quellen hinzufügen.
 4. Mindestens diese Originaldokumente als Quellen hinzufügen (Links in `quellen.md`):
    - Bundesbank-Richtlinien zur MFI-Zinsstatistik, Fassung 01.07.2026

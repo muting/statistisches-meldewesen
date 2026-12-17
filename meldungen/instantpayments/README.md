@@ -20,12 +20,12 @@ gezielter finanzieller restriktiver Maßnahmen verweigerten Echtzeitüberweisung
 | --- | --- |
 | [`kontext.md`](kontext.md) | Fachlicher Kontext für das Notebook: Rechtsrahmen, Meldepflichtige, Meldebögen, Definitionen, Fristen, Meldeweg, FAQ |
 | [`quellen.md`](quellen.md) | Alle offiziellen Dokumente mit Link, Herausgeber, Stand und Gültigkeit |
-| [`gemini-anweisungen.md`](gemini-anweisungen.md) | Anweisungen/Skill-Prompt für das Gemini Notebook |
+| [`anweisungen.md`](anweisungen.md) | Anweisungen/Skill-Prompt für das Gemini Notebook |
 
 ## Nutzung im Gemini Notebook
 
-1. `kontext.md` und `gemini-anweisungen.md` als Quellen hochladen.
+1. `kontext.md` und `anweisungen.md` als Quellen hochladen.
 2. Die in `quellen.md` als **Kernquelle** markierten Dokumente (PDF/Webseite) zusätzlich als Quelle hinzufügen.
-3. `gemini-anweisungen.md` als Notebook-Anweisung verwenden.
+3. `anweisungen.md` als Notebook-Anweisung verwenden.
 
 Stand der Recherche: 17.12.2026.
